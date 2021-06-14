@@ -26,3 +26,9 @@
 ### each mean width fitting
 <img src="https://github.com/hmdyt/b4ex_plastic_scintillator/blob/main/img/week1/determineMeanWidth3021_CH26.svg" width=50%><img src="https://github.com/hmdyt/b4ex_plastic_scintillator/blob/main/img/week1/determineMeanWidth3021_CH29.svg" width=50%>
 <br><br><br>
+
+# HV - width 直線
+<img src="https://github.com/hmdyt/b4ex_plastic_scintillator/blob/main/img/week1/HV_Width_ch26.svg" width=50%><img src="https://github.com/hmdyt/b4ex_plastic_scintillator/blob/main/img/week1/HV_Width_ch29.svg" width=50%>
+
+<img src="https://github.com/hmdyt/b4ex_plastic_scintillator/blob/main/img/week1/HV_Width_ch26_showzero.svg" width=50%><img src="https://github.com/hmdyt/b4ex_plastic_scintillator/blob/main/img/week1/HV_Width_ch29_showzero.svg" width=50%>
+<br><br><br>
