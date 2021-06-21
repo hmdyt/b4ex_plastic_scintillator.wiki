@@ -25,4 +25,4 @@
 # time lag - distance (4 scinti separeted)
 
 # th2d
-
+<img src="https://github.com/hmdyt/b4ex_plastic_scintillator/blob/main/img/week2/AngleTH2D.svg" width=50%><img src="https://github.com/hmdyt/b4ex_plastic_scintillator/blob/no_stat_box/img/week2/AngleTH2D.svg" width=50%>
