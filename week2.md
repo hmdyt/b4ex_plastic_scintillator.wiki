@@ -12,7 +12,7 @@
 [layer 8 (up)](https://github.com/hmdyt/b4ex_plastic_scintillator/wiki/layer8)  
 
 # TH2D
-- The trigger scintillator was placed at the center of arrayed scintillators (340 mm)
+- The trigger scintillator was placed at the center of arrayed scintillators (340 mm)  
 <img src="https://github.com/hmdyt/b4ex_plastic_scintillator/blob/main/img/week2/AngleTH2D.svg" width=50%><img src="https://github.com/hmdyt/b4ex_plastic_scintillator/blob/no_stat_box/img/week2/AngleTH2D.svg" width=50%>
 
 # TH2D calibrated
