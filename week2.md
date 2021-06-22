@@ -9,7 +9,7 @@
 [layer 5](https://github.com/hmdyt/b4ex_plastic_scintillator/wiki/layer5)  
 [layer 6](https://github.com/hmdyt/b4ex_plastic_scintillator/wiki/layer6)  
 [layer 7](https://github.com/hmdyt/b4ex_plastic_scintillator/wiki/layer7)  
-[layer 8 (up)](https://github.com/hmdyt/b4ex_plastic_scintillator/wiki/layer8)  
+[layer 8 (top)](https://github.com/hmdyt/b4ex_plastic_scintillator/wiki/layer8)  
 
 # TH2D
 The trigger scintillator was placed at the center of arrayed scintillators (340 mm).
