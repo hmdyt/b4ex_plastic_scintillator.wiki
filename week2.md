@@ -20,3 +20,6 @@ The trigger scintillator was placed at the center of arrayed scintillators (340 
 
 # TH2D calibrated rebined
 <img src="https://github.com/hmdyt/b4ex_plastic_scintillator/blob/main/img/week2/AngleTH2D_calibrated_rebined.svg" width=50%><img src="https://github.com/hmdyt/b4ex_plastic_scintillator/blob/no_stat_box/img/week2/AngleTH2D_calibrated_rebined.svg" width=50%>
+
+# tracks for each event
+[link](https://github.com/hmdyt/b4ex_plastic_scintillator/wiki/tracks)
